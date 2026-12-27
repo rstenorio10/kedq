@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marmita Ké d Q</title>
+    <!-- Fontes inspiradas no banner -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="site-header" id="header">
+        <nav class="navbar" aria-label="Navegação principal">
+            <!-- Logo -->
+            <a href="#inicio" class="img-logo" aria-label="Início Marmita Ké d Q">
+                <!-- Coloque o caminho da sua logo aqui (ex: ./img/logo.png) -->
+                <img src="./" alt="Logotipo Marmita Ké d Q" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <!-- Fallback visual caso a imagem ainda não esteja na pasta -->
+                <div class="logo-placeholder">
+                    <span class="logo-cactus" aria-hidden="true">🌵</span>
+                    <div class="logo-text">
+                        <strong>Marmita</strong>
+                        <span>Ké d Q</span>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Menu de Navegação -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#pratos-da-casa" class="nav-item active">Pratos da Casa</a></li>
+                <li><a href="#especial-do-dia" class="nav-item">Especial do Dia</a></li>
+                <li><a href="#bebidas" class="nav-item">Bebidas</a></li>
+            </ul>
+
+            <!-- Botão Menu Mobile (Hambúrguer) -->
+            <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="inicio">
+        <section class="sec-principal" aria-label="Destaques Marmita Ké d Q">
+            <div class="hero-carousel" id="hero-carousel">
+                <!-- Slide 1: Pratos da Casa -->
+                <article class="hero-slide active">
+                    <img
+                        src="./img/banner-prato-casa.jpg"
+                        alt="Prato da casa servido de segunda a sábado"
+                        class="slide-bg"
+                        onerror="this.src='https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1400&q=80';"
+                    >
+                    <div class="slide-overlay"></div>
+                    <div class="slide-content">
+                        <span class="slide-badge badge-gold">🔥 Segunda a Sábado</span>
+                        <h1 class="slide-title">O Melhor <span>Prato da Casa</span> Bem Servido!</h1>
+                        <p class="slide-desc">Contra-filé com ovo e fritas, bisteca, calabresa, frango grelhado e muito mais. Feito na hora com tempero caseiro.</p>
+                        <div class="slide-actions">
+                            <a href="#pratos-da-casa" class="btn-cta btn-primary">Ver Pratos da Casa</a>
+                            <span class="slide-price-tag">A partir de <strong>R$ 20,00</strong></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Slide 2: Especial de Sábado - Feijoada -->
+                <article class="hero-slide" id="especial-do-dia">
+                    <img
+                        src="./img/banner-feijoada.jpg"
+                        alt="Feijoada especial de sábado"
+                        class="slide-bg"
+                        loading="lazy"
+                        onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Feijoada_%C3%A0_transmontana.jpg/1280px-Feijoada_%C3%A0_transmontana.jpg';"
+                    >
+                    <div class="slide-overlay overlay-feijoada"></div>
+                    <div class="slide-content">
+                        <span class="slide-badge badge-red">⭐ Especial de Sábado</span>
+                        <h2 class="slide-title">Dia de <span>Feijoada</span> Completa!</h2>
+                        <p class="slide-desc">Aquele sabor tradicional de sábado com carnes nobres, arroz soltinho, farofa crocante, couve e laranja. Faça seu pedido com antecedência!</p>
+                        <div class="slide-actions">
+                            <a href="#pratos-da-casa" class="btn-cta btn-primary">Garantir a Minha</a>
+                            <span class="slide-price-tag">Somente aos <strong>Sábados</strong></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Slide 3: Bebidas Geladas -->
+                <article class="hero-slide" id="bebidas">
+                    <img
+                        src="./img/banner-bebidas.jpg"
+                        alt="Bebidas trincando de gelada"
+                        class="slide-bg"
+                        loading="lazy"
+                        onerror="this.src='https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=1400&q=80';"
+                    >
+                    <div class="slide-overlay overlay-bebidas"></div>
+                    <div class="slide-content">
+                        <span class="slide-badge badge-green">❄️ Trincando de Gelada</span>
+                        <h2 class="slide-title">Complete com <span>Bebidas</span> Geladas!</h2>
+                        <p class="slide-desc">Coca-Cola, Fanta, Guaraná, Dolly, refrigerante em lata e água com ou sem gás para acompanhar sua marmita perfeitamente.</p>
+                        <div class="slide-actions">
+                            <a href="#pratos-da-casa" class="btn-cta btn-green">Ver Pratos da Casa</a>
+                            <span class="slide-price-tag">A partir de <strong>R$ 2,50</strong></span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Setas de Navegação -->
+                <button type="button" class="carousel-arrow arrow-prev" id="arrow-prev" aria-label="Slide anterior">&#10094;</button>
+                <button type="button" class="carousel-arrow arrow-next" id="arrow-next" aria-label="Próximo slide">&#10095;</button>
+
+                <!-- Indicadores (Dots) -->
+                <div class="carousel-dots" id="carousel-dots" aria-label="Navegação dos banners">
+                    <button type="button" class="dot active" data-slide="0" aria-label="Ir para Pratos da Casa"></button>
+                    <button type="button" class="dot" data-slide="1" aria-label="Ir para Especial de Sábado - Feijoada"></button>
+                    <button type="button" class="dot" data-slide="2" aria-label="Ir para Bebidas"></button>
+                </div>
+
+                <!-- Barra de progresso do tempo -->
+                <div class="carousel-progress" aria-hidden="true">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cards-1" id="pratos-da-casa" aria-labelledby="titulo-pratos">
+            <div class="cards-header">
+                <span class="section-tag">🔥 Pratos da Casa</span>
+                <h2 class="section-title" id="titulo-pratos">Escolha sua <span>Marmitex</span> de Hoje</h2>
+                <p class="section-subtitle">Comida caseira feita na hora, bem servida e com aquele tempero especial.</p>
+            </div>
+
+            <div class="cards-stack">
+                <!-- Fileira 1 -->
+                <div class="cards-grid">
+                    <article class="marmita-card">
+                        <div class="card-img-box">
+                            <img
+                                src="./img/contra-file.jpg"
+                                alt="Marmitex de Contra-filé com ovo"
+                                loading="lazy"
+                                onerror="this.src='https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/170630997665b4395856962_75_75.jpeg';"
+                            >
+                            <span class="card-badge badge-gold">Mais Pedido</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Contra-filé com ovo</h3>
+                            <p class="card-desc">Contra-filé suculento acebolado, ovo frito, arroz branco, feijão da casa, batata frita ou salada.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 26,00</span>
+                                <button type="button" class="btn-add" data-item="Contra-filé com ovo" data-price="26.00">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="marmita-card">
+                        <div class="card-img-box">
+                            <img
+                                src="./img/bisteca.jpg"
+                                alt="Marmitex de Bisteca com ovo"
+                                loading="lazy"
+                                onerror="this.src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxZnFjCNtvTvVtwYy7OWy_8_uTS8ID6RabmVk-p_09aJ0dv3ZComi-fEvY&s=10';"
+                            >
+                            <span class="card-badge badge-red">Com Ovo</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Bisteca com ovo</h3>
+                            <p class="card-desc">Bisteca na chapa com ovo frito, arroz branco, feijão da casa e batata frita ou salada fresca.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 20,00</span>
+                                <button type="button" class="btn-add" data-item="Bisteca com ovo" data-price="20.00">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="marmita-card">
+                        <div class="card-img-box">
+                            <img
+                                src="./img/frango-grelhado.jpg"
+                                alt="Marmitex de Filé de frango grelhado"
+                                loading="lazy"
+                                onerror="this.src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmF79GJujBawnBZT5nYlWzF99Ss9ENy6rGGBPumCpjkG4pR1J0G95fgXw&s=10';"
+                            >
+                            <span class="card-badge badge-green">Tempero Caseiro</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Filé de frango grelhado</h3>
+                            <p class="card-desc">Filé de frango grelhado, arroz soltinho, farofa e legumes.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 20,00</span>
+                                <button type="button" class="btn-add" data-item="Filé de frango grelhado" data-price="20.00">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Fileira 2 -->
+                <div class="cards-grid">
+                    <article class="marmita-card">
+                        <div class="card-img-box">
+                            <img
+                                src="./img/picadinho.jpg"
+                                alt="Marmitex de Picadinho"
+                                loading="lazy"
+                                onerror="this.src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGVEJmjGqQtocULJ5SP9phL0_tE4oCplXQ_wlTMNdYCUPMcj3KL7oQjaGf&s=10';"
+                            >
+                            <span class="card-badge badge-gold">Mais Pedido</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Picadinho</h3>
+                            <p class="card-desc">Carne macia em cubos ao molho caseiro com legumes, acompanhada de arroz soltinho, feijão bem temperado e farofa crocante.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 22,00</span>
+                                <button type="button" class="btn-add" data-item="Picadinho" data-price="22.00">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="marmita-card">
+                        <div class="card-img-box">
+                            <img
+                                src="./img/calabresa.jpg"
+                                alt="Marmitex de Calabresa Acebolada"
+                                loading="lazy"
+                                onerror="this.src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMBrYwE0XyCbH4_DjLbNSGI8KMAxaVKiGOnPYyLMa4o9JKnbJhaIWjDhY&s=10';"
+                            >
+                            <span class="card-badge badge-red">Com Ovo</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Calabresa</h3>
+                            <p class="card-desc">Calabresa acebolada douradinha na chapa com ovo frito, arroz branco, feijão da casa e batata frita ou salada fresca.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 20,00</span>
+                                <button type="button" class="btn-add" data-item="Calabresa" data-price="20.00">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="marmita-card">
+                        <div class="card-img-box">
+                            <img
+                                src="./img/frango-molho.jpg"
+                                alt="Marmitex de Frango ao Molho"
+                                loading="lazy"
+                                onerror="this.src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPhkQnUVIKGw9WHO1m0W31g7Th0SZOGw9BgG-3H_F7qAdGDTWzNHaIs8-p&s=10';"
+                            >
+                            <span class="card-badge badge-green">Tempero Caseiro</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Frango ao Molho</h3>
+                            <p class="card-desc">Pedaços suculentos de frango cozido no molho bem encorpado com batata, arroz soltinho, feijão e salada do dia.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 20,00</span>
+                                <button type="button" class="btn-add" data-item="Frango ao Molho" data-price="20.00">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Fileira 3 -->
+                <div class="cards-grid">
+                    <article class="marmita-card">
+                        <div class="card-img-box">
+                            <img
+                                src="./img/linguica-toscana.jpg"
+                                alt="Marmitex de Linguiça Toscana"
+                                loading="lazy"
+                                onerror="this.src='https://i.ytimg.com/vi/Mt1KuO1l-s8/hqdefault.jpg';"
+                            >
+                            <span class="card-badge badge-gold">Tradicional</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Linguiça Toscana</h3>
+                            <p class="card-desc">Linguiça toscana fatiada, macarrão alho e óleo, arroz branco, feijão, farofa e couve refogada.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 20,00</span>
+                                <button type="button" class="btn-add" data-item="Linguiça Toscana" data-price="20.00">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="marmita-card">
+                        <div class="card-img-box">
+                            <img
+                                src="./img/marmitex-mista.jpg"
+                                alt="Marmitex Mista com bisteca e linguiça toscana"
+                                loading="lazy"
+                                onerror="this.src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVw5kh_uqJin211yToQReZO5hKoGbF323RXiRLczYeipqXxkS7PLRFjpw&s=10';"
+                            >
+                            <span class="card-badge badge-red">Dupla</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Marmitex Mista</h3>
+                            <p class="card-desc">Bisteca frita e linguiça toscana com ovo frito, arroz branco, feijão da casa e farofa.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 25,00</span>
+                                <button type="button" class="btn-add" data-item="Marmitex Mista" data-price="25.00">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="marmita-card">
+                        <div class="card-img-box">
+                            <img
+                                src="./img/costela-mandioca.jpg"
+                                alt="Marmitex de Costela Cozida com Mandioca"
+                                loading="lazy"
+                                onerror="this.src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKApMnmOMcWvP-BUhPCOSf_W1yhlHbZsUDtKbt4umLIluNaU-Nj0dU2Ig&s=10';"
+                            >
+                            <span class="card-badge badge-green">Bem Encorpada</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Costela Cozida com Mandioca</h3>
+                            <p class="card-desc">Pedaços suculentos de costela cozida com mandioca bem encorpada, arroz soltinho, feijão, salada ou fritas.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 20,00</span>
+                                <button type="button" class="btn-add" data-item="Costela Cozida com Mandioca" data-price="20.00">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+       <section class="cards-bebidas" id="bebidas" aria-labelledby="titulo-bebidas">
+            <div class="cards-header">
+                <span class="section-tag section-tag--green">❄️ Bebidas Geladas</span>
+                <h2 class="section-title" id="titulo-bebidas">Bebidas para <span>Acompanhar</span></h2>
+                <p class="section-subtitle">Refrigerantes 2 litros, latas e água mineral prontos para ir junto com o seu pedido.</p>
+
+                <div class="drink-filters" role="group" aria-label="Filtrar bebidas">
+                    <button type="button" class="filter-btn active" data-filter="all">Todas</button>
+                    <button type="button" class="filter-btn" data-filter="2l">2 Litros</button>
+                    <button type="button" class="filter-btn" data-filter="lata">Lata</button>
+                    <button type="button" class="filter-btn" data-filter="agua">Água Mineral</button>
+                </div>
+            </div>
+
+            <div class="cards-stack">
+                <!-- 2 Litros -->
+                <div class="cards-grid">
+                    <article class="marmita-card drink-card" data-category="2l">
+                        <div class="card-img-box">
+                            <img
+                                src="https://http2.mlstatic.com/D_NQ_NP_741015-MLA110951791308_052026-O.webp"
+                                alt="Coca-Cola 2 litros"
+                                loading="lazy"
+                            >
+                            <span class="card-badge badge-red">2 Litros</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Coca-Cola 2L</h3>
+                            <p class="card-desc">Refrigerante Coca-Cola garrafa 2 litros.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 15,00</span>
+                                <button type="button" class="btn-add" data-item="Coca-Cola 2L" data-price="15.00">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="marmita-card drink-card" data-category="2l">
+                        <div class="card-img-box">
+                            <img
+                                src="https://d3mhu901409m9r.cloudfront.net/Custom/Content/Products/39/84/39847_refrigerante-fanta-laranja-pet-2l-p52269_l3_639122778676530039.webp"
+                                alt="Fanta Laranja 2 litros"
+                                loading="lazy"
+                            >
+                            <span class="card-badge badge-gold">2 Litros</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Fanta Laranja 2L</h3>
+                            <p class="card-desc">Refrigerante Fanta sabor laranja garrafa 2 litros.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 15,00</span>
+                                <button type="button" class="btn-add" data-item="Fanta Laranja 2L" data-price="15.00">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="marmita-card drink-card" data-category="2l">
+                        <div class="card-img-box">
+                            <img
+                                src="https://pizzabrasil.comprageral.com/_core/_uploads/69/2021/03/0058260321h755fgb129.jpg"
+                                alt="Guaraná Antarctica 2 litros"
+                                loading="lazy"
+                            >
+                            <span class="card-badge badge-green">2 Litros</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Guaraná Antarctica 2L</h3>
+                            <p class="card-desc">Refrigerante Guaraná Antarctica garrafa 2 litros.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 15,00</span>
+                                <button type="button" class="btn-add" data-item="Guaraná Antarctica 2L" data-price="15.00">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Lata -->
+                <div class="cards-grid">
+                    <article class="marmita-card drink-card" data-category="lata">
+                        <div class="card-img-box">
+                            <img
+                                src="https://http2.mlstatic.com/D_NQ_NP_796618-MLB101396044826_122025-O-coca-cola-refrigerante-lata-350ml-pack-24unidades-sem-acucar.webp"
+                                alt="Coca-Cola lata"
+                                loading="lazy"
+                            >
+                            <span class="card-badge badge-red">Lata</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Coca-Cola Lata</h3>
+                            <p class="card-desc">Refrigerante Coca-Cola em lata.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 7,00</span>
+                                <button type="button" class="btn-add" data-item="Coca-Cola Lata" data-price="7.00">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="marmita-card drink-card" data-category="lata">
+                        <div class="card-img-box">
+                            <img
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-CfJ6CmFuIzGxoh5tQV_-J-ABfxaOh03Mns_AUy2pqw&s"
+                            >
+                            <span class="card-badge badge-gold">Lata</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Fanta Laranja Lata</h3>
+                            <p class="card-desc">Refrigerante Fanta sabor laranja em lata.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 7,00</span>
+                                <button type="button" class="btn-add" data-item="Fanta Laranja Lata" data-price="7.00">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="marmita-card drink-card" data-category="lata">
+                        <div class="card-img-box">
+                            <img
+                                src="https://http2.mlstatic.com/D_NQ_NP_748490-MLA111665409334_062026-O-refrigerante-guarana-antarctica-lata-350ml-kit-c6.webp"
+                                alt="Guaraná Antarctica lata"
+                                loading="lazy"
+                            >
+                            <span class="card-badge badge-green">Lata</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Guaraná Antarctica Lata</h3>
+                            <p class="card-desc">Refrigerante Guaraná Antarctica em lata.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 7,00</span>
+                                <button type="button" class="btn-add" data-item="Guaraná Antarctica Lata" data-price="7.00">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Água Mineral -->
+                <div class="cards-grid cards-grid--agua">
+                    <article class="marmita-card drink-card" data-category="agua">
+                        <div class="card-img-box">
+                            <img
+                                src="https://http2.mlstatic.com/D_NQ_NP_701837-MLA110357170778_052026-O.webp"
+                                alt="Água mineral sem gás"
+                                loading="lazy"
+                            >
+                            <span class="card-badge badge-green">Sem Gás</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Água Mineral</h3>
+                            <p class="card-desc">Água mineral sem gás.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 2,50</span>
+                                <button type="button" class="btn-add" data-item="Água Mineral" data-price="2.50">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="marmita-card drink-card" data-category="agua">
+                        <div class="card-img-box">
+                            <img
+                                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtf4Kg8bMBJNeUr-I20xLgGt-OxG__h_nr_PETf8EUziKthCQkwogptag&s=10"
+                                alt="Água mineral com gás"
+                                loading="lazy"
+                            >
+                            <span class="card-badge badge-gold">Com Gás</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Água Mineral com Gás</h3>
+                            <p class="card-desc">Água mineral com gás.</p>
+                            <div class="card-footer">
+                                <span class="card-price">R$ 3,50</span>
+                                <button type="button" class="btn-add" data-item="Água Mineral com Gás" data-price="3.50">
+                                    Pedir Agora
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div></div>
+    </footer>
+
+    <div class="toast-feedback" id="toast-feedback" role="status" aria-live="polite"></div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
