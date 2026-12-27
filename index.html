@@ -536,8 +536,79 @@
         </section>
     </main>
 
-    <footer>
-        <div></div>
+   <footer class="site-footer" id="footer" aria-label="Informações do restaurante e pagamento">
+        <div class="footer-container">
+            <!-- Coluna 1: Marca e Redes Sociais -->
+            <div class="footer-col footer-brand">
+                <div class="footer-logo">
+                    <span class="logo-cactus" aria-hidden="true">🌵</span>
+                    <div class="logo-text">
+                        <strong>Marmita</strong>
+                        <span>Ké d Q</span>
+                    </div>
+                </div>
+                <p class="footer-copy">
+                    Comida caseira feita na hora, bem servida e com aquele tempero de verdade para o seu dia a dia.
+                </p>
+                <div class="social-links" aria-label="Redes sociais">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram da Marmita Ké d Q">
+                        <span>📷</span> Instagram
+                    </a>
+                    <a href="https://wa.me/5511987488840" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--whatsapp" aria-label="WhatsApp da Marmita Ké d Q">
+                        <span>💬</span> WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Coluna 2: Endereço Fictício e Atendimento -->
+            <div class="footer-col">
+                <h3 class="footer-title">Endereço e Atendimento</h3>
+                <ul class="footer-list">
+                    <li><strong>Endereço:</strong> Rua das Palmeiras, 412 — Pirituba, São Paulo - SP (fictício)</li>
+                    <li><strong>Horário:</strong> Seg. a Sáb., das 10h30 às 15h</li>
+                    <li><strong>Contato:</strong> (11) 98748-8840</li>
+                </ul>
+
+                <div class="fulfillment-box">
+                    <span class="footer-label">Como você prefere receber?</span>
+                    <div class="fulfillment-toggle" role="group" aria-label="Modalidade de atendimento">
+                        <button type="button" class="fulfillment-btn active" data-mode="Entrega">🛵 Entrega</button>
+                        <button type="button" class="fulfillment-btn" data-mode="Retirar no local">🏪 Retirar no local</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coluna 3: Pagamentos (Pix e Cartões) -->
+            <div class="footer-col">
+                <h3 class="footer-title">Formas de Pagamento</h3>
+
+                <div class="payment-group">
+                    <span class="footer-label">Pagamento via Pix</span>
+                    <div class="pix-card">
+                        <div class="pix-info">
+                            <span class="pix-badge">PIX</span>
+                            <code class="pix-key" id="pix-key">pix@marmitakedq.com.br</code>
+                        </div>
+                        <button type="button" class="btn-copy-pix" id="btn-copy-pix">Copiar</button>
+                    </div>
+                </div>
+
+                <div class="payment-group">
+                    <span class="footer-label">Aceitamos Cartões</span>
+                    <ul class="card-badges" aria-label="Bandeiras e modalidades de cartão aceitas">
+                        <li class="payment-chip">💳 Crédito</li>
+                        <li class="payment-chip">💳 Débito</li>
+                        <li class="payment-chip">🍽️ Vale Refeição</li>
+                        <li class="payment-chip">Visa / Master / Elo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Marmita Ké d Q — Todos os direitos reservados.</p>
+            <p class="footer-note">Entrega rápida ou retirada no balcão • Consulte taxas por bairro.</p>
+        </div>
     </footer>
 
     <div class="toast-feedback" id="toast-feedback" role="status" aria-live="polite"></div>
