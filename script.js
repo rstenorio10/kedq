@@ -247,4 +247,38 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     }
+
+    // ================= FOOTER: MODALIDADE E PIX =================
+    const fulfillmentButtons = document.querySelectorAll('.fulfillment-btn');
+    const copyPixBtn = document.getElementById('btn-copy-pix');
+    const pixKeyEl = document.getElementById('pix-key');
+
+    fulfillmentButtons.forEach((button) => {
+        button.addEventListener('click', () => {
+            const mode = button.dataset.mode || 'Entrega';
+            fulfillmentButtons.forEach((btn) => {
+                btn.classList.toggle('active', btn === button);
+            });
+            showToast(`Modalidade selecionada: ${mode}`);
+        });
+    });
+
+    if (copyPixBtn && pixKeyEl) {
+        copyPixBtn.addEventListener('click', async () => {
+            const pixKey = pixKeyEl.textContent.trim();
+            try {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    await navigator.clipboard.writeText(pixKey);
+                }
+                const originalLabel = copyPixBtn.textContent;
+                copyPixBtn.textContent = 'Copiado!';
+                showToast(`Chave Pix copiada: ${pixKey}`);
+                setTimeout(() => {
+                    copyPixBtn.textContent = originalLabel;
+                }, 1600);
+            } catch {
+                showToast(`Chave Pix: ${pixKey}`);
+            }
+        });
+    }
 });
