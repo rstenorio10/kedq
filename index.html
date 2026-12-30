@@ -45,87 +45,89 @@
 
     <main id="inicio">
         <section class="sec-principal" aria-label="Destaques Marmita Ké d Q">
-            <div class="hero-carousel" id="hero-carousel">
-                <!-- Slide 1: Pratos da Casa -->
-                <article class="hero-slide active">
-                    <img
-                        src="./img/banner-prato-casa.jpg"
-                        alt="Prato da casa servido de segunda a sábado"
-                        class="slide-bg"
-                        onerror="this.src='https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1400&q=80';"
-                    >
-                    <div class="slide-overlay"></div>
-                    <div class="slide-content">
-                        <span class="slide-badge badge-gold">🔥 Segunda a Sábado</span>
-                        <h1 class="slide-title">O Melhor <span>Prato da Casa</span> Bem Servido!</h1>
-                        <p class="slide-desc">Contra-filé com ovo e fritas, bisteca, calabresa, frango grelhado e muito mais. Feito na hora com tempero caseiro.</p>
-                        <div class="slide-actions">
-                            <a href="#pratos-da-casa" class="btn-cta btn-primary">Ver Pratos da Casa</a>
-                            <span class="slide-price-tag">A partir de <strong>R$ 20,00</strong></span>
-                        </div>
+    <div class="hero-wrapper">
+        <div class="hero-carousel" id="hero-carousel">
+            <!-- Slide 1 -->
+            <article class="hero-slide active" data-slide-section="pratos-da-casa">
+                <div class="hero-text">
+                    <span class="slide-badge badge-gold">🔥 Quinta-Feira</span>
+                    <h1 class="slide-title">Baião de Dois com <span>Contra Filé</span></h1>
+                    <p class="slide-desc">Arroz soltinho cozido com feijão, queijo coalho derretido, bacon crocante, temperos frescos e contra filé grelhado na hora.</p>
+                    <div class="slide-actions">
+                        <a href="#pratos-da-casa" class="btn-cta btn-primary">Ver Pratos da Casa</a>
+                        <span class="slide-price-tag">A partir de <strong>R$ 20,00</strong></span>
                     </div>
-                </article>
-
-                <!-- Slide 2: Especial de Sábado - Feijoada -->
-                <article class="hero-slide" id="especial-do-dia">
-                    <img
-                        src="./img/banner-feijoada.jpg"
-                        alt="Feijoada especial de sábado"
-                        class="slide-bg"
-                        loading="lazy"
-                        onerror="this.src='https://i.pinimg.com/736x/1c/a1/38/1ca1387a4e203cd4810c30ba396667ac.jpg';"
-                    >
-                    <div class="slide-overlay overlay-feijoada"></div>
-                    <div class="slide-content">
-                        <span class="slide-badge badge-red">⭐ Especial de Sábado</span>
-                        <h2 class="slide-title">Dia de <span>Feijoada</span> Completa!</h2>
-                        <p class="slide-desc">Aquele sabor tradicional de sábado com carnes nobres, arroz soltinho, farofa crocante, couve e laranja. Faça seu pedido com antecedência!</p>
-                        <div class="slide-actions">
-                            <a href="#pratos-da-casa" class="btn-cta btn-primary">Garantir a Minha</a>
-                            <span class="slide-price-tag">Somente aos <strong>Sábados</strong></span>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Slide 3: Bebidas Geladas -->
-                <article class="hero-slide" id="bebidas">
-                    <img
-                        src="./img/banner-bebidas.jpg"
-                        alt="Bebidas trincando de gelada"
-                        class="slide-bg"
-                        loading="lazy"
-                        onerror="this.src='https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=1400&q=80';"
-                    >
-                    <div class="slide-overlay overlay-bebidas"></div>
-                    <div class="slide-content">
-                        <span class="slide-badge badge-green">❄️ Trincando de Gelada</span>
-                        <h2 class="slide-title">Complete com <span>Bebidas</span> Geladas!</h2>
-                        <p class="slide-desc">Coca-Cola, Fanta, Guaraná, Dolly, refrigerante em lata e água com ou sem gás para acompanhar sua marmita perfeitamente.</p>
-                        <div class="slide-actions">
-                            <a href="#pratos-da-casa" class="btn-cta btn-green">Ver Pratos da Casa</a>
-                            <span class="slide-price-tag">A partir de <strong>R$ 2,50</strong></span>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Setas de Navegação -->
-                <button type="button" class="carousel-arrow arrow-prev" id="arrow-prev" aria-label="Slide anterior">&#10094;</button>
-                <button type="button" class="carousel-arrow arrow-next" id="arrow-next" aria-label="Próximo slide">&#10095;</button>
-
-                <!-- Indicadores (Dots) -->
-                <div class="carousel-dots" id="carousel-dots" aria-label="Navegação dos banners">
-                    <button type="button" class="dot active" data-slide="0" aria-label="Ir para Pratos da Casa"></button>
-                    <button type="button" class="dot" data-slide="1" aria-label="Ir para Especial de Sábado - Feijoada"></button>
-                    <button type="button" class="dot" data-slide="2" aria-label="Ir para Bebidas"></button>
                 </div>
-
-                <!-- Barra de progresso do tempo -->
-                <div class="carousel-progress" aria-hidden="true">
-                    <div class="progress-bar" id="progress-bar"></div>
+                <div class="hero-media">
+                    <div class="hero-photo-frame">
+                        <img
+                            src="./img/banner-prato-casa.jpg"
+                            alt="Prato da casa servido de segunda a sábado"
+                            class="slide-bg"
+                            onerror="this.src='https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80';"
+                        >
+                    </div>
                 </div>
-            </div>
-        </section>
+            </article>
 
+            <!-- Slide 2 -->
+            <article class="hero-slide" id="especial-do-dia" data-slide-section="especial-do-dia">
+                <div class="hero-text">
+                    <span class="slide-badge badge-red">⭐ Especial de Sábado</span>
+                    <h2 class="slide-title">Dia de <span>Feijoada</span> Completa!</h2>
+                    <p class="slide-desc">Aquele sabor tradicional de sábado com carnes nobres, arroz soltinho, farofa crocante, couve e laranja. Faça seu pedido com antecedência!</p>
+                    <div class="slide-actions">
+                        <a href="#pratos-da-casa" class="btn-cta btn-primary">Garantir a Minha</a>
+                        <span class="slide-price-tag">Somente aos <strong>Sábados</strong></span>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <div class="hero-photo-frame">
+                        <img
+                            src="./img/foto-feijoada.png"
+                            alt="Feijoada especial de sábado"
+                            class="slide-bg"
+                        >
+                    </div>
+                </div>
+            </article>
+
+            <!-- Slide 3 -->
+            <article class="hero-slide" data-slide-section="bebidas">
+                <div class="hero-text">
+                    <span class="slide-badge badge-green">❄️ Trincando de Gelada</span>
+                    <h2 class="slide-title">Complete com <span>Bebidas</span> Geladas!</h2>
+                    <p class="slide-desc">Coca-Cola, Fanta, Guaraná, refrigerante em lata e água com ou sem gás para acompanhar sua marmita perfeitamente.</p>
+                    <div class="slide-actions">
+                        <a href="#bebidas" class="btn-cta btn-green">Ver Bebidas</a>
+                        <span class="slide-price-tag">A partir de <strong>R$ 2,50</strong></span>
+                    </div>
+                </div>
+                <div class="hero-media">
+                    <div class="hero-photo-frame">
+                        <img
+                            src="./img/banner-bebidas.jpg"
+                            alt="Bebidas trincando de gelada"
+                            class="slide-bg"
+                            onerror="this.src='https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=1200&q=80';"
+                        >
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <!-- Controles inferiores -->
+        <div class="carousel-dots" id="carousel-dots" aria-label="Navegação dos banners">
+            <button type="button" class="dot active" data-slide="0" aria-label="Ir para Pratos da Casa"></button>
+            <button type="button" class="dot" data-slide="1" aria-label="Ir para Especial de Sábado - Feijoada"></button>
+            <button type="button" class="dot" data-slide="2" aria-label="Ir para Bebidas"></button>
+        </div>
+    </div>
+
+    <div class="carousel-progress" aria-hidden="true">
+        <div class="progress-bar" id="progress-bar"></div>
+    </div>
+</section>
         <section class="cards-1" id="pratos-da-casa" aria-labelledby="titulo-pratos">
             <div class="cards-header">
                 <span class="section-tag">🔥 Pratos da Casa</span>
@@ -139,15 +141,15 @@
                     <article class="marmita-card">
                         <div class="card-img-box">
                             <img
-                                src="./img/contra-file.jpg"
+                                src="./img/contra-fritas-ovo.jpeg"
                                 alt="Marmitex de Contra-filé com ovo"
                                 loading="lazy"
-                                onerror="this.src='https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/170630997665b4395856962_75_75.jpeg';"
+                                
                             >
                             <span class="card-badge badge-gold">Mais Pedido</span>
                         </div>
                         <div class="card-body">
-                            <h3 class="card-title">Contra-filé com ovo</h3>
+                            <h3 class="card-title">Contra-filé com Ovo e Fritas</h3>
                             <p class="card-desc">Contra-filé suculento acebolado, ovo frito, arroz branco, feijão da casa, batata frita ou salada.</p>
                             <div class="card-footer">
                                 <span class="card-price">R$ 26,00</span>
@@ -161,10 +163,10 @@
                     <article class="marmita-card">
                         <div class="card-img-box">
                             <img
-                                src="./img/bisteca.jpg"
+                                src="./img/bisteca-ovo.jpeg"
                                 alt="Marmitex de Bisteca com ovo"
                                 loading="lazy"
-                                onerror="this.src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxZnFjCNtvTvVtwYy7OWy_8_uTS8ID6RabmVk-p_09aJ0dv3ZComi-fEvY&s=10';"
+                               
                             >
                             <span class="card-badge badge-red">Com Ovo</span>
                         </div>
@@ -252,15 +254,15 @@
                     <article class="marmita-card">
                         <div class="card-img-box">
                             <img
-                                src="./img/frango-molho.jpg"
+                                src="./img/frango-batata.jpeg"
                                 alt="Marmitex de Frango ao Molho"
                                 loading="lazy"
-                                onerror="this.src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPhkQnUVIKGw9WHO1m0W31g7Th0SZOGw9BgG-3H_F7qAdGDTWzNHaIs8-p&s=10';"
+                                
                             >
                             <span class="card-badge badge-green">Tempero Caseiro</span>
                         </div>
                         <div class="card-body">
-                            <h3 class="card-title">Frango ao Molho</h3>
+                            <h3 class="card-title">Frango ao Molho com Batata</h3>
                             <p class="card-desc">Pedaços suculentos de frango cozido no molho bem encorpado com batata, arroz soltinho, feijão e salada do dia.</p>
                             <div class="card-footer">
                                 <span class="card-price">R$ 20,00</span>
@@ -299,10 +301,10 @@
                     <article class="marmita-card">
                         <div class="card-img-box">
                             <img
-                                src="./img/marmitex-mista.jpg"
+                                src="./img/bisteca-ovo-toscana.jpeg"
                                 alt="Marmitex Mista com bisteca e linguiça toscana"
                                 loading="lazy"
-                                onerror="this.src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVw5kh_uqJin211yToQReZO5hKoGbF323RXiRLczYeipqXxkS7PLRFjpw&s=10';"
+                                
                             >
                             <span class="card-badge badge-red">Dupla</span>
                         </div>
@@ -343,7 +345,7 @@
             </div>
         </section>
 
-       <section class="cards-bebidas" id="bebidas" aria-labelledby="titulo-bebidas">
+        <section class="cards-bebidas" id="bebidas" aria-labelledby="titulo-bebidas">
             <div class="cards-header">
                 <span class="section-tag section-tag--green">❄️ Bebidas Geladas</span>
                 <h2 class="section-title" id="titulo-bebidas">Bebidas para <span>Acompanhar</span></h2>
@@ -451,6 +453,7 @@
                         <div class="card-img-box">
                             <img
                                 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-CfJ6CmFuIzGxoh5tQV_-J-ABfxaOh03Mns_AUy2pqw&s"
+                                alt="Fanta Laranja lata"
                             >
                             <span class="card-badge badge-gold">Lata</span>
                         </div>
@@ -536,7 +539,7 @@
         </section>
     </main>
 
-   <footer class="site-footer" id="footer" aria-label="Informações do restaurante e pagamento">
+    <footer class="site-footer" id="footer" aria-label="Informações do restaurante e pagamento">
         <div class="footer-container">
             <!-- Coluna 1: Marca e Redes Sociais -->
             <div class="footer-col footer-brand">
@@ -551,11 +554,17 @@
                     Comida caseira feita na hora, bem servida e com aquele tempero de verdade para o seu dia a dia.
                 </p>
                 <div class="social-links" aria-label="Redes sociais">
-                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram da Marmita Ké d Q">
-                        <span>📷</span> Instagram
+                    <a href="https://www.instagram.com/marmita20265/" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--instagram" aria-label="Instagram da Marmita Ké d Q">
+                        <svg class="social-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
+                            <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/>
+                        </svg>
+                        <span>Instagram</span>
                     </a>
-                    <a href="https://wa.me/5511987488840" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--whatsapp" aria-label="WhatsApp da Marmita Ké d Q">
-                        <span>💬</span> WhatsApp
+                    <a href="https://wa.me/5511991072765" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--whatsapp" aria-label="WhatsApp da Marmita Ké d Q">
+                        <svg class="social-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor">
+                            <path d="M12.04 2c-5.52 0-10 4.44-10 9.92 0 1.75.46 3.46 1.33 4.97L2 22l5.26-1.37a10.07 10.07 0 0 0 4.78 1.21h.01c5.52 0 10-4.44 10-9.92 0-2.65-1.04-5.14-2.93-7.01A9.97 9.97 0 0 0 12.04 2m5.85 14.37c-.24.68-1.41 1.3-1.97 1.38-.5.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.27-4.91-4.24-5.06-4.44-.15-.2-1.21-1.6-1.21-3.05s.77-2.16 1.04-2.46c.27-.3.6-.37.8-.37h.58c.18 0 .43-.07.67.51.25.6.85 2.05.92 2.2.08.15.13.32.03.52-.1.2-.15.32-.3.5-.15.18-.32.4-.45.54-.15.15-.31.32-.13.62.18.3.8 1.31 1.71 2.12 1.18 1.04 2.17 1.36 2.47 1.51.3.15.48.13.66-.08.18-.2.76-.88.96-1.18.2-.3.4-.25.68-.15.28.1 1.77.83 2.07.98.3.15.5.23.58.36.08.13.08.76-.16 1.44Z"/>
+                        </svg>
+                        <span>WhatsApp</span>
                     </a>
                 </div>
             </div>
@@ -564,9 +573,9 @@
             <div class="footer-col">
                 <h3 class="footer-title">Endereço e Atendimento</h3>
                 <ul class="footer-list">
-                    <li><strong>Endereço:</strong> Rua das Palmeiras, 412 — Pirituba, São Paulo - SP (fictício)</li>
-                    <li><strong>Horário:</strong> Seg. a Sáb., das 10h30 às 15h</li>
-                    <li><strong>Contato:</strong> (11) 98748-8840</li>
+                    <li><strong>Endereço:</strong> Rua Talha-Mar, 162 — Damasceno, São Paulo - SP - 02879-030</li>
+                    <li><strong>Horário:</strong> Ter. a Sáb., das 10h30 às 15h</li>
+                    <li><strong>Contato:</strong> (11) 99107-2765</li>
                 </ul>
 
                 <div class="fulfillment-box">
@@ -587,7 +596,7 @@
                     <div class="pix-card">
                         <div class="pix-info">
                             <span class="pix-badge">PIX</span>
-                            <code class="pix-key" id="pix-key">pix@marmitakedq.com.br</code>
+                            <code class="pix-key" id="pix-key">11991072765</code>
                         </div>
                         <button type="button" class="btn-copy-pix" id="btn-copy-pix">Copiar</button>
                     </div>
@@ -606,10 +615,151 @@
         </div>
 
         <div class="footer-bottom">
+            <a href="#inicio" class="btn-back-top" id="btn-back-top" aria-label="Voltar para o início da página">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 19V5"/>
+                    <path d="m5 12 7-7 7 7"/>
+                </svg>
+                <span>Voltar ao início</span>
+            </a>
             <p>© 2026 Marmita Ké d Q — Todos os direitos reservados.</p>
             <p class="footer-note">Entrega rápida ou retirada no balcão • Consulte taxas por bairro.</p>
         </div>
     </footer>
+
+    <!-- ================= PAINEL LATERAL DE PEDIDO (DRAWER / MODAL) ================= -->
+    <div class="order-overlay" id="order-overlay" aria-hidden="true"></div>
+
+    <aside class="order-drawer" id="order-drawer" role="dialog" aria-modal="true" aria-labelledby="order-drawer-title" aria-hidden="true">
+        <div class="order-drawer-header">
+            <div>
+                <span class="order-kicker">🛒 Seu Pedido</span>
+                <h2 class="order-drawer-title" id="order-drawer-title">Finalizar Marmitex</h2>
+            </div>
+            <button type="button" class="order-close-btn" id="order-close-btn" aria-label="Fechar painel de pedido">✕</button>
+        </div>
+
+        <div class="order-drawer-body">
+            <!-- 1. Todos os itens selecionados no pedido -->
+            <section class="order-section" id="order-selected-section" aria-label="Itens selecionados">
+                <div class="order-section-top">
+                    <span class="order-step-label">Itens do pedido</span>
+                    <button type="button" class="order-clear-btn" id="order-clear-btn" aria-label="Excluir todos os itens do pedido">
+                        🗑️ Limpar tudo
+                    </button>
+                </div>
+
+                <!-- Lista completa de todos os itens acumulados -->
+                <div class="order-cart-list" id="order-cart-list"></div>
+
+                <!-- Prévia compacta do último item adicionado -->
+                <div class="order-featured-item order-featured-item--compact" id="order-featured-item">
+                    <img src="" alt="" id="order-item-img" class="order-item-img">
+                    <div class="order-item-info">
+                        <span class="order-last-tag">Último adicionado</span>
+                        <h3 id="order-item-name">Nome do prato</h3>
+                        <p id="order-item-desc">Descrição do prato</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Retirar ou Entrega -->
+            <section class="order-section" aria-label="Modalidade de recebimento">
+                <span class="order-step-label">Como você prefere receber?</span>
+                <div class="order-mode-grid" role="group" aria-label="Escolha entre retirada ou entrega">
+                    <button type="button" class="order-mode-btn active" data-order-mode="Retirar no local" aria-pressed="true">
+                        <span>🏪</span> Retirar no local
+                    </button>
+                    <button type="button" class="order-mode-btn" data-order-mode="Entrega" aria-pressed="false">
+                        <span>🛵</span> Pedir para entrega
+                    </button>
+                </div>
+
+                <!-- Campos de endereço (visíveis apenas ao clicar em Entrega) -->
+                <div class="order-address-box" id="order-address-box" hidden>
+                    <div class="order-field order-field--full">
+                        <label for="delivery-street">Nome da rua</label>
+                        <input type="text" id="delivery-street" placeholder="Ex: Rua das Palmeiras" autocomplete="street-address">
+                    </div>
+                    <div class="order-field-row">
+                        <div class="order-field">
+                            <label for="delivery-number">Número</label>
+                            <input type="text" id="delivery-number" placeholder="Ex: 412">
+                        </div>
+                        <div class="order-field">
+                            <label for="delivery-cep">CEP</label>
+                            <input type="text" id="delivery-cep" placeholder="00000-000" inputmode="numeric" maxlength="9">
+                        </div>
+                    </div>
+                    <div class="order-field order-field--full">
+                        <label for="delivery-phone">Telefone de contato</label>
+                        <input type="tel" id="delivery-phone" placeholder="(11) 991072765" inputmode="tel" maxlength="15">
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Forma de Pagamento -->
+            <section class="order-section" aria-label="Forma de pagamento">
+                <span class="order-step-label">Forma de pagamento</span>
+                <div class="order-payment-grid" role="radiogroup" aria-label="Escolha a forma de pagamento">
+                    <label class="payment-option">
+                        <input type="radio" name="order-payment" value="Pix" checked>
+                        <span>💠 Pix</span>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="order-payment" value="Cartão de Crédito">
+                        <span>💳 Crédito</span>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="order-payment" value="Cartão de Débito">
+                        <span>💳 Débito</span>
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="order-payment" value="Vale Refeição">
+                        <span>🍽️ Vale Refeição</span>
+                    </label>
+                    <label class="payment-option payment-option--full">
+                        <input type="radio" name="order-payment" value="Dinheiro">
+                        <span>💵 Dinheiro</span>
+                    </label>
+                </div>
+
+                <!-- Bloco Pix (visível apenas quando Pix está selecionado) -->
+                <div class="order-pix-box" id="order-pix-box">
+                    <div class="order-pix-header">
+                        <span class="pix-badge">PIX</span>
+                        <strong>Chave para pagamento</strong>
+                    </div>
+                    <div class="order-pix-row">
+                        <code class="order-pix-key" id="order-pix-key">11991072765</code>
+                        <button type="button" class="order-copy-pix-btn" id="order-copy-pix-btn">Copiar Pix</button>
+                    </div>
+                    <small class="order-pix-hint">Copie a chave acima para realizar o pagamento e depois clique em Confirmar pedido.</small>
+                </div>
+
+                <div class="order-change-box" id="order-change-box" hidden>
+                    <label for="payment-change">Precisa de troco para quanto? (opcional)</label>
+                    <input type="text" id="payment-change" placeholder="Ex: R$ 50,00">
+                </div>
+            </section>
+        </div>
+
+        <!-- Rodapé fixo do painel -->
+        <div class="order-drawer-footer">
+            <div class="order-summary-row">
+                <span>Total do pedido</span>
+                <strong id="order-total-price">R$ 0,00</strong>
+            </div>
+            <div class="order-footer-actions">
+                <button type="button" class="order-btn order-btn--secondary" id="order-continue-btn">
+                    Continuar comprando
+                </button>
+                <button type="button" class="order-btn order-btn--primary" id="order-confirm-btn">
+                    Confirmar pedido
+                </button>
+            </div>
+        </div>
+    </aside>
 
     <div class="toast-feedback" id="toast-feedback" role="status" aria-live="polite"></div>
 
